@@ -148,6 +148,11 @@ main {
   margin-top: 6px;
 }
 
+#alt-1 {
+  text-decoration: none;
+  color: #c8102e;
+}
+
 /* Mesazhi i gabimit */
 .error {
   min-height: 22px;
