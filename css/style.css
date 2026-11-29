@@ -694,3 +694,138 @@ main.faqe-rreth {
   padding: 21px;
   margin-top: 56px;
 }
+
+/* ===== Faqja Filmat ===== */
+/* Rregulli i përgjithshëm "main" është për faqet me formë; këtu kthehet në bllok */
+main.filmat-main {
+  display: block;
+  min-height: 0;
+}
+
+.shfaqjet h1,
+.shfaqjet h2 {
+  font-family: Impact, Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.shfaqjet h1 {
+  font-size: 35px;
+  margin-bottom: 16px;
+}
+
+.shfaqjet h2 {
+  font-size: 26px;
+  margin-bottom: 13px;
+}
+
+/* Shiriti i filtrave */
+.filtri {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filtri-butona {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  background: transparent;
+  color: #f1ece8;
+  border: 1px solid #c8102e;
+  border-radius: 6px;
+  font-family: Impact, Arial, sans-serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #c8102e;
+  color: #ffffff;
+}
+
+#kerko {
+  width: 240px;
+  max-width: 100%;
+  padding: 10px 12px;
+  background: #000000;
+  color: #f1ece8;
+  border: 1px solid #2e2a2a;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#kerko:focus {
+  outline: none;
+  border-color: #c8102e;
+}
+
+.nuk-ka {
+  margin-top: 24px;
+  color: #a79f9a;
+}
+
+/* ===== Faqja Filmat: Së shpejti (vetëm për t'u parë, pa ndërveprim) ===== */
+.filmat-se-shpejti {
+  margin-top: 48px;
+}
+
+/* Kartat më të zbehta se filmat që rezervohen, dhe pa ndërveprim */
+.film-soon {
+  opacity: 0.55;
+  pointer-events: none;
+  cursor: default;
+}
+
+.film-soon .poster {
+  position: relative;
+}
+
+/* Etiketa "Së shpejti" mbi poster */
+.soon-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 10px;
+  background: #c8102e;
+  color: #ffffff;
+  border-radius: 6px;
+  font-family: Impact, Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* Data e premierës në vend të butonit */
+.soon-data {
+  margin-top: auto;
+  color: #c8102e;
+  font-family: Impact, Arial, sans-serif;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+/* Fotot e posterave (s1 - s3) */
+.s1 {
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
+    url("../Logo/doomsday.jpg") center / cover no-repeat #1b0003;
+}
+.s2 {
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
+    url("../Logo/alien-romulus.jpg") center / cover no-repeat #1b0003;
+}
+.s3 {
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
+    url("../Logo/black-gate.jpg") center 30% / cover no-repeat #1b0003;
+}
