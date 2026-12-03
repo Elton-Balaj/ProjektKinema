@@ -159,6 +159,10 @@ main {
   color: #ff6b6b;
 }
 
+.error.success {
+  color: #7ddc8f;
+}
+
 /* Butoni Hyr */
 #login button[type="submit"] {
   margin-top: 6px;
@@ -407,7 +411,7 @@ main {
 }
 
 /* Mesazhi i gabimit */
-#registerForm .error {
+#registerForm .error:not(.success) {
   min-height: 22px;
   color: #ff6b6b;
 }
