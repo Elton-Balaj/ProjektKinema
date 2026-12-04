@@ -64,7 +64,7 @@ body {
   color: #c90c2b;
   border-bottom: 2px solid #c90c2b;
 }
-/* ===== Forma e hyrjes ===== */
+
 main {
   min-height: calc(100vh - 90px);
   display: flex;
@@ -123,7 +123,6 @@ main {
   border-color: #c8102e;
 }
 
-/* Butoni Shfaq/Fshih fjalëkalimin */
 #login button[type="button"] {
   align-self: flex-end;
   padding: 12px 14px;
@@ -140,7 +139,6 @@ main {
   background: #c8102e;
 }
 
-/* Checkbox-i "Më mbaj të kyçur" */
 #login .checkbox {
   display: flex;
   align-items: left;
@@ -153,7 +151,6 @@ main {
   color: #c8102e;
 }
 
-/* Mesazhi i gabimit */
 .error {
   min-height: 22px;
   color: #ff6b6b;
@@ -163,7 +160,6 @@ main {
   color: #7ddc8f;
 }
 
-/* Butoni Hyr */
 #login button[type="submit"] {
   margin-top: 6px;
   padding: 11px 22px;
@@ -186,7 +182,6 @@ main {
   text-align: center;
 }
 
-/*Pjesa e filmave apo slides*/
 .slider {
   position: relative;
   height: 650px;
@@ -306,7 +301,6 @@ main {
   right: 16px;
 }
 
-/* ===== Faqja Regjistrohu ===== */
 .narrow {
   max-width: 520px;
 }
@@ -338,7 +332,6 @@ main {
   font-size: 15px;
 }
 
-/* Fushat: text, email, password dhe select */
 #registerForm input[type="text"],
 #registerForm input[type="email"],
 #registerForm input[type="password"],
@@ -358,7 +351,6 @@ main {
   border-color: #c8102e;
 }
 
-/* Fjalëkalimi me butonin Shfaq */
 .pass-row {
   display: flex;
   gap: 8px;
@@ -383,7 +375,6 @@ main {
   background: #c8102e;
 }
 
-/* Radio buttons (lloji i biletës) */
 #registerForm fieldset {
   margin-top: 13px;
   padding: 13px;
@@ -397,7 +388,6 @@ main {
   font-size: 15px;
 }
 
-/* Radio dhe checkbox me etiketën e tyre */
 #registerForm .check {
   display: flex;
   align-items: center;
@@ -410,13 +400,11 @@ main {
   accent-color: #c8102e;
 }
 
-/* Mesazhi i gabimit */
 #registerForm .error:not(.success) {
   min-height: 22px;
   color: #ff6b6b;
 }
 
-/* Butoni Regjistrohu */
 #registerForm .btn {
   margin-top: 6px;
   padding: 11px 22px;
@@ -478,6 +466,18 @@ main {
   border: 1px solid #2e2a2a;
   border-radius: 6px;
   overflow: hidden;
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.film:hover {
+  border-color: #c8102e;
+  box-shadow:
+    0 0 0 1px #000000,
+    0 0 18px rgba(255, 0, 191, 0.45);
+  transform: translateY(-4px);
 }
 
 .poster {
@@ -562,7 +562,6 @@ main {
     url("../Logo/alien.jpg") center 20% / cover no-repeat #1b0003;
 }
 
-/*Sidebar*/
 .sidebar {
   flex: 0 0 350px;
   background: #141212;
@@ -625,7 +624,6 @@ main {
   font-size: 14px;
 }
 
-/* ===== Footer ===== */
 .footer {
   padding: 24px 32px;
   text-align: center;
@@ -634,17 +632,6 @@ main {
   border-top: 3px solid #c8102e;
 }
 
-@media (max-width: 640px) {
-  .panel {
-    padding: 22px;
-  }
-
-  .panel h1 {
-    font-size: 29px;
-  }
-}
-
-/* ===== Faqja Rreth nesh ===== */
 main.faqe-rreth {
   display: block;
   min-height: 0;
@@ -699,8 +686,6 @@ main.faqe-rreth {
   margin-top: 56px;
 }
 
-/* ===== Faqja Filmat ===== */
-/* Rregulli i përgjithshëm "main" është për faqet me formë; këtu kthehet në bllok */
 main.filmat-main {
   display: block;
   min-height: 0;
@@ -723,7 +708,6 @@ main.filmat-main {
   margin-bottom: 13px;
 }
 
-/* Shiriti i filtrave */
 .filtri {
   display: flex;
   flex-wrap: wrap;
@@ -778,12 +762,10 @@ main.filmat-main {
   color: #a79f9a;
 }
 
-/* ===== Faqja Filmat: Së shpejti (vetëm për t'u parë, pa ndërveprim) ===== */
 .filmat-se-shpejti {
   margin-top: 48px;
 }
 
-/* Kartat më të zbehta se filmat që rezervohen, dhe pa ndërveprim */
 .film-soon {
   opacity: 0.55;
   pointer-events: none;
@@ -794,7 +776,6 @@ main.filmat-main {
   position: relative;
 }
 
-/* Etiketa "Së shpejti" mbi poster */
 .soon-badge {
   position: absolute;
   top: 12px;
@@ -808,7 +789,6 @@ main.filmat-main {
   letter-spacing: 1px;
 }
 
-/* Data e premierës në vend të butonit */
 .soon-data {
   margin-top: auto;
   color: #c8102e;
@@ -817,7 +797,6 @@ main.filmat-main {
   letter-spacing: 1px;
 }
 
-/* Fotot e posterave (s1 - s3) */
 .s1 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
