@@ -58,7 +58,7 @@ function renditFilmat() {
     return renditjaFillestare.get(a) - renditjaFillestare.get(b);
   });
 
-  filmatgrid.append(...filmatRenditur);
+  filmgrid.append(...filmatRenditur);
   filtro();
 }
 
