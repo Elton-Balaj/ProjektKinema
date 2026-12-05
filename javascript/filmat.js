@@ -3,6 +3,12 @@ const filmat = document.querySelectorAll("#filmgrid .film");
 const kerko = document.getElementById("kerko");
 const nukKa = document.getElementById("nukKa");
 
+const filmgrid = document.getElementById("filmgrid");
+const renditja = document.getElementById("renditja");
+const renditjaFillestare = new Map(
+  [...filmat].map((film, index) => [film, index]),
+);
+
 let zhanriAktual = "all";
 
 function filtro() {
@@ -39,3 +45,21 @@ butonat.forEach((buton) => {
 });
 
 kerko.addEventListener("input", filtro);
+function renditFilmat() {
+  const filmatRenditur = [...filmat].sort((a, b) => {
+    if (renditja.value === "shortest") {
+      return Number(a.dataset.duration) - Number(b.dataset.duration);
+    }
+
+    if (renditja.value === "longest") {
+      return Number(b.dataset.duration) - Number(a.dataset.duration);
+    }
+
+    return renditjaFillestare.get(a) - renditjaFillestare.get(b);
+  });
+
+  filmatgrid.append(...filmatRenditur);
+  filtro();
+}
+
+renditja.addEventListener("change", renditFilmat);
