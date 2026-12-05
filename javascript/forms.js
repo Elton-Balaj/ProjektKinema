@@ -17,7 +17,6 @@ document.querySelectorAll(".toggle-pass").forEach((buton) => {
 function validate(form) {
   const mesazhi = form.querySelector(".error");
   const fushaEmail = form.querySelector('input[type="email"]');
-  // Përdor ID-në, sepse lloji ndryshon në "text" kur shtypet Shfaq.
   const fushaFjalekalimit = form.querySelector("#password");
   const eshteRegjistrim = form.id === "registerForm";
 
@@ -34,7 +33,7 @@ function validate(form) {
   if (eshteRegjistrim) {
     const emri = form.querySelector("#name");
     if (!emri || emri.value.trim().length < 3) {
-      return deshto("Shkruaj emrin dhe mbiemrin (të paktën 3 karaktere).");
+      return deshto("Shkruaj emrin dhe mbiemrin.");
     }
   }
 
