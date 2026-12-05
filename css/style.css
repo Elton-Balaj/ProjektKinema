@@ -822,6 +822,7 @@ main.filmat-main {
   border: 1px solid #2e2a2a;
   border-radius: 6px;
   font: inherit;
+  margin-bottom: 22px;
 }
 
 #renditja:focus {
