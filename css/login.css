@@ -1,0 +1,88 @@
+.Hyrja {
+  background: #141212;
+  border: 1px solid #2e2a2a;
+  border-top: 4px solid #c8102e;
+  border-radius: 6px;
+  padding: 32px;
+}
+
+.Hyrja h1 {
+  font-family: Impact, "Arial Narrow", Arial, sans-serif;
+  font-weight: 400;
+  font-size: 35px;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+#login {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#login label {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+#login input[type="email"],
+#login input[type="password"],
+#login input[type="text"] {
+  width: 100%;
+  padding: 11px;
+  background: #000000;
+  color: #f1ece8;
+  border: 1px solid #2e2a2a;
+  border-radius: 6px;
+  font: inherit;
+}
+
+#login input:focus {
+  outline: none;
+  border-color: #c8102e;
+}
+
+#login button[type="button"] {
+  align-self: flex-end;
+  padding: 12px 14px;
+  background: transparent;
+  color: #f1ece8;
+  border: 1px solid #c8102e;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#login button[type="button"]:hover {
+  background: #c8102e;
+}
+
+#login .checkbox {
+  display: flex;
+  align-items: left;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+#login button[type="submit"] {
+  margin-top: 6px;
+  padding: 11px 22px;
+  background: #c8102e;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-family: Impact, "Arial Narrow", Arial, sans-serif;
+  font-size: 17px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+#login button[type="submit"]:hover {
+  background: #8f0b21;
+}
+
+.llogari {
+  margin-top: 19px;
+  text-align: center;
+}

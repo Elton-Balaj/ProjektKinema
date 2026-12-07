@@ -79,73 +79,6 @@ main {
   margin: 50px auto;
 }
 
-.Hyrja {
-  background: #141212;
-  border: 1px solid #2e2a2a;
-  border-top: 4px solid #c8102e;
-  border-radius: 6px;
-  padding: 32px;
-}
-
-.Hyrja h1 {
-  font-family: Impact, "Arial Narrow", Arial, sans-serif;
-  font-weight: 400;
-  font-size: 35px;
-  letter-spacing: 1px;
-  margin-bottom: 16px;
-}
-
-#login {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-#login label {
-  margin-top: 10px;
-  font-size: 15px;
-}
-
-#login input[type="email"],
-#login input[type="password"],
-#login input[type="text"] {
-  width: 100%;
-  padding: 11px;
-  background: #000000;
-  color: #f1ece8;
-  border: 1px solid #2e2a2a;
-  border-radius: 6px;
-  font: inherit;
-}
-
-#login input:focus {
-  outline: none;
-  border-color: #c8102e;
-}
-
-#login button[type="button"] {
-  align-self: flex-end;
-  padding: 12px 14px;
-  background: transparent;
-  color: #f1ece8;
-  border: 1px solid #c8102e;
-  border-radius: 6px;
-  font: inherit;
-  font-size: 14px;
-  cursor: pointer;
-}
-
-#login button[type="button"]:hover {
-  background: #c8102e;
-}
-
-#login .checkbox {
-  display: flex;
-  align-items: left;
-  gap: 8px;
-  margin-top: 6px;
-}
-
 #alt-1 {
   text-decoration: none;
   color: #c8102e;
@@ -158,72 +91,6 @@ main {
 
 .error.success {
   color: #7ddc8f;
-}
-
-#login button[type="submit"] {
-  margin-top: 6px;
-  padding: 11px 22px;
-  background: #c8102e;
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  font-family: Impact, "Arial Narrow", Arial, sans-serif;
-  font-size: 17px;
-  letter-spacing: 1px;
-  cursor: pointer;
-}
-
-#login button[type="submit"]:hover {
-  background: #8f0b21;
-}
-
-.llogari {
-  margin-top: 19px;
-  text-align: center;
-}
-
-.slider {
-  position: relative;
-  height: 650px;
-  overflow: hidden;
-}
-
-.slider::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 80px;
-  pointer-events: none;
-  background: linear-gradient(to top, #050505, transparent);
-}
-
-.slide {
-  display: none;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: flex-start;
-  height: 100%;
-  padding: 80px 104px;
-}
-
-.slide.active {
-  display: flex;
-}
-
-.slide h2 {
-  font-family: Impact, Arial, sans-serif;
-  font-weight: 400;
-  font-size: 56px;
-  letter-spacing: 1px;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
-}
-
-.slide p {
-  margin: 8px 0 16px;
-  font-size: 18px;
-  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
 .btn {
@@ -240,115 +107,6 @@ main {
 
 .btn:hover {
   background: #5e0413;
-}
-
-.g1 {
-  background:
-    linear-gradient(
-      to top,
-      rgba(0, 0, 0, 0.9) 0%,
-      rgba(0, 0, 0, 0.5) 35%,
-      rgba(0, 0, 0, 0) 70%
-    ),
-    url("../Logo/avengers.jpg") center 20% / cover no-repeat #1b0003;
-}
-
-.g2 {
-  background:
-    linear-gradient(
-      to top,
-      rgba(0, 0, 0, 0.9) 0%,
-      rgba(0, 0, 0, 0.5) 35%,
-      rgba(0, 0, 0, 0) 70%
-    ),
-    url("../Logo/24993.jpg") center 30% / cover no-repeat #3a0a12;
-}
-
-.g3 {
-  background:
-    linear-gradient(
-      to top,
-      rgba(0, 0, 0, 0.9) 0%,
-      rgba(0, 0, 0, 0.5) 35%,
-      rgba(0, 0, 0, 0) 70%
-    ),
-    url("../Logo/the-odyssey-3840x2160-25035.jpg") center 30% / cover no-repeat
-      #1a0a0a;
-}
-
-.arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  z-index: 2;
-  width: 44px;
-  height: 44px;
-  background: rgba(0, 0, 0, 0.6);
-  color: #ffffff;
-  border: 1px solid #c8102e;
-  cursor: pointer;
-}
-
-.arrow:hover {
-  background: red;
-}
-
-.prev {
-  left: 16px;
-}
-
-.next {
-  right: 16px;
-}
-
-.narrow {
-  max-width: 520px;
-}
-
-.panel {
-  background: #141212;
-  border: 1px solid #2e2a2a;
-  border-top: 4px solid #c8102e;
-  border-radius: 6px;
-  padding: 32px;
-}
-
-.panel h1 {
-  font-family: Impact, Arial, sans-serif;
-  font-weight: 400;
-  font-size: 35px;
-  letter-spacing: 1px;
-  margin-bottom: 16px;
-}
-
-#registerForm {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-#registerForm label {
-  margin-top: 10px;
-  font-size: 15px;
-}
-
-#registerForm input[type="text"],
-#registerForm input[type="email"],
-#registerForm input[type="password"],
-#registerForm select {
-  width: 100%;
-  padding: 11px;
-  background: #000000;
-  color: #f1ece8;
-  border: 1px solid #2e2a2a;
-  border-radius: 6px;
-  font: inherit;
-}
-
-#registerForm input:focus,
-#registerForm select:focus {
-  outline: none;
-  border-color: #c8102e;
 }
 
 .pass-row {
@@ -375,82 +133,11 @@ main {
   background: #c8102e;
 }
 
-#registerForm fieldset {
-  margin-top: 13px;
-  padding: 13px;
-  border: 1px solid #2e2a2a;
-  border-radius: 6px;
-}
-
-#registerForm legend {
-  padding: 0 6px;
-  color: #a79f9a;
-  font-size: 15px;
-}
-
-#registerForm .check {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 6px;
-}
-
-#registerForm input[type="radio"],
-#registerForm input[type="checkbox"] {
-  accent-color: #c8102e;
-}
-
-#registerForm .error:not(.success) {
-  min-height: 22px;
-  color: #ff6b6b;
-}
-
-#registerForm .btn {
-  margin-top: 6px;
-  padding: 11px 22px;
-  background: #c8102e;
-  color: #ffffff;
-  border: none;
-  border-radius: 6px;
-  font-family: Impact, "Arial Narrow", Arial, sans-serif;
-  font-size: 17px;
-  letter-spacing: 1px;
-  cursor: pointer;
-}
-
-#registerForm .btn:hover {
-  background: #8f0b21;
-}
-
-.alt {
-  margin-top: 19px;
-  text-align: center;
-}
-
 .shfaqjet {
   width: 100%;
   max-width: 1100px;
   margin: 0 auto;
   padding: 32px 19px;
-}
-
-.layout {
-  display: flex;
-  gap: 32px;
-  align-items: flex-start;
-}
-
-.content {
-  flex: 1;
-}
-
-.content h2,
-.sidebar h2 {
-  font-family: Impact, Arial, sans-serif;
-  font-weight: 400;
-  font-size: 26px;
-  letter-spacing: 1px;
-  margin-bottom: 13px;
 }
 
 .grid {
@@ -525,49 +212,48 @@ main {
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/avengers.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p2 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/24993.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p3 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/the-odyssey-3840x2160-25035.jpg") center 20% / cover no-repeat
       #1b0003;
 }
+
 .p4 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/freddy.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p5 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/spiderman.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p6 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/dune.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p7 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/hoppers.jpg") center 20% / cover no-repeat #1b0003;
 }
+
 .p8 {
   background:
     linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
     url("../Logo/alien.jpg") center 20% / cover no-repeat #1b0003;
-}
-
-.sidebar {
-  flex: 0 0 350px;
-  background: #141212;
-  border-left: 4px solid #c8102e;
-  padding: 21px;
-  margin-top: 45px;
 }
 
 .schedule {
@@ -585,247 +271,10 @@ main {
   font-family: Impact, Arial, sans-serif;
 }
 
-.note {
-  margin-top: 16px;
-  color: #a79f9a;
-  font-size: 14px;
-}
-
-.soon-title {
-  margin-top: 30px;
-}
-
-.soon li {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 0;
-  border-bottom: 1px solid #c8102e;
-}
-
-.soon li:last-child {
-  border-bottom: none;
-}
-
-.soon-date {
-  flex: 0 0 90px;
-  color: #c8102e;
-  font-family: Impact, Arial, sans-serif;
-}
-
-.soon strong {
-  display: block;
-  font-weight: 400;
-  font-size: 16px;
-}
-
-.soon small {
-  color: #a79f9a;
-  font-size: 14px;
-}
-
 .footer {
   padding: 24px 32px;
   text-align: center;
   color: #a79f9a;
   font-size: 14px;
   border-top: 3px solid #c8102e;
-}
-
-main.faqe-rreth {
-  display: block;
-  min-height: 0;
-}
-
-.rreth-wrap {
-  display: flex;
-  gap: 32px;
-  align-items: flex-start;
-  width: 100%;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 40px 19px;
-}
-
-.rreth-content {
-  flex: 1;
-}
-
-.rreth-content h1 {
-  font-family: Impact, "Arial Narrow", Arial, sans-serif;
-  font-weight: 400;
-  font-size: 35px;
-  letter-spacing: 1px;
-  margin-bottom: 16px;
-}
-
-.rreth-content h2,
-.rreth-sidebar h2 {
-  font-family: Impact, Arial, sans-serif;
-  font-weight: 400;
-  font-size: 26px;
-  letter-spacing: 1px;
-  margin-bottom: 13px;
-}
-
-.rreth-panel {
-  background: #141212;
-  border: 1px solid #2e2a2a;
-  border-top: 4px solid #c8102e;
-  border-radius: 6px;
-  padding: 24px;
-  margin-bottom: 20px;
-  line-height: 1.6;
-}
-
-.rreth-sidebar {
-  flex: 0 0 300px;
-  background: #141212;
-  border-left: 4px solid #c8102e;
-  padding: 21px;
-  margin-top: 56px;
-}
-
-main.filmat-main {
-  display: block;
-  min-height: 0;
-}
-
-.shfaqjet h1,
-.shfaqjet h2 {
-  font-family: Impact, Arial, sans-serif;
-  font-weight: 400;
-  letter-spacing: 1px;
-}
-
-.shfaqjet h1 {
-  font-size: 35px;
-  margin-bottom: 16px;
-}
-
-.shfaqjet h2 {
-  font-size: 26px;
-  margin-bottom: 13px;
-}
-
-.filtri {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.filtri-butona {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.filter-btn {
-  padding: 8px 16px;
-  background: transparent;
-  color: #f1ece8;
-  border: 1px solid #c8102e;
-  border-radius: 6px;
-  font-family: Impact, Arial, sans-serif;
-  font-size: 15px;
-  letter-spacing: 1px;
-  cursor: pointer;
-}
-
-.filter-btn:hover,
-.filter-btn.active {
-  background: #c8102e;
-  color: #ffffff;
-}
-
-#kerko {
-  width: 240px;
-  max-width: 100%;
-  padding: 10px 12px;
-  background: #000000;
-  color: #f1ece8;
-  border: 1px solid #2e2a2a;
-  border-radius: 6px;
-  font: inherit;
-}
-
-#kerko:focus {
-  outline: none;
-  border-color: #c8102e;
-}
-
-.nuk-ka {
-  margin-top: 24px;
-  color: #a79f9a;
-}
-
-.filmat-se-shpejti {
-  margin-top: 48px;
-}
-
-.film-soon {
-  opacity: 0.55;
-  pointer-events: none;
-  cursor: default;
-}
-
-.film-soon .poster {
-  position: relative;
-}
-
-.soon-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  padding: 4px 10px;
-  background: #c8102e;
-  color: #ffffff;
-  border-radius: 6px;
-  font-family: Impact, Arial, sans-serif;
-  font-size: 13px;
-  letter-spacing: 1px;
-}
-
-.soon-data {
-  margin-top: auto;
-  color: #c8102e;
-  font-family: Impact, Arial, sans-serif;
-  font-size: 16px;
-  letter-spacing: 1px;
-}
-
-.s1 {
-  background:
-    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
-    url("../Logo/doomsday.jpg") center / cover no-repeat #1b0003;
-}
-.s2 {
-  background:
-    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
-    url("../Logo/alien-romulus.jpg") center / cover no-repeat #1b0003;
-}
-.s3 {
-  background:
-    linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0) 60%),
-    url("../Logo/black-gate.jpg") center 30% / cover no-repeat #1b0003;
-}
-
-#renditja {
-  width: 240px;
-  max-width: 100%;
-  padding: 10px 12px;
-  background: #000;
-  color: #f1ece8;
-  border: 1px solid #2e2a2a;
-  border-radius: 6px;
-  font: inherit;
-  margin-bottom: 22px;
-}
-
-#renditja:focus {
-  outline: none;
-  border-color: #c8102e;
 }
