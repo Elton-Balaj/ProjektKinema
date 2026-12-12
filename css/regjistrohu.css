@@ -99,3 +99,9 @@
   margin-top: 19px;
   text-align: center;
 }
+
+.panel:hover {
+  margin-top: -5px;
+  border-color: #c8102e;
+  box-shadow: 0 10px 26px rgba(200, 16, 46, 0.2);
+}
