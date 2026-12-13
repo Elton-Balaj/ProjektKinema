@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rezervimet | KinoMax</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/rezervimet.css" />
+  </head>
+  <body class="reservations-page">
+    <header class="koka">
+      <img
+        id="figura"
+        src="Logo/kino-logo-png_seeklogo-444169-removebg-preview.png"
+        alt="Logo"
+        width="90"
+      />
+
+      <a class="logo" href="index.html">Kino<span>Max</span></a>
+
+      <nav class="navbar">
+        <ul id="listaNav">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="filmat.html">Filmat</a></li>
+          <li><a href="rezervimet.html">Rezervimet</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="regjistrohu.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="reservations-main">
+      <div class="reservations-heading">
+        <p class="reservations-eyebrow">KINOMAX · LLOGARIA JUAJ</p>
+        <h1>Rezervimet e mia</h1>
+        <p>Shiko detajet e biletave që ke konfirmuar.</p>
+      </div>
+      <div
+        id="reservationsList"
+        class="reservations-list"
+        aria-live="polite"
+      ></div>
+      <section id="emptyReservations" class="empty-reservations" hidden>
+        <div class="empty-icon" aria-hidden="true">▣</div>
+        <h2>Nuk keni ende rezervime.</h2>
+        <p>Kur të konfirmosh një rezervim, ai do të shfaqet këtu.</p>
+        <a class="reservations-button" href="filmat.html">Shiko filmat</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>KinoMax, Rruga Jakup Balaj 57, Prishtine</p>
+      <p>Tel: 044 904 084 | info@kinomax.gmail.com</p>
+      <p>2026 KinoMax. Projekt universitar.</p>
+    </footer>
+    <script src="javascript/rezervimet.js"></script>
+  </body>
+</html>

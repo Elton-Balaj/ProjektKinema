@@ -1,0 +1,244 @@
+body.reservations-page {
+  min-height: 100vh;
+}
+
+.reservations-main {
+  display: block;
+  width: 90%;
+  max-width: 1080px;
+  min-height: 80vh;
+  margin: 0 auto;
+  padding: 52px 0 75px;
+}
+
+.reservations-heading {
+  margin-bottom: 30px;
+}
+
+.reservations-eyebrow {
+  color: #d5a1aa;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.reservations-heading h1 {
+  margin: 9px 0;
+  color: white;
+  font:
+    42px Impact,
+    Arial,
+    sans-serif;
+}
+
+.reservations-heading > p:last-child {
+  color: #a99da0;
+}
+
+.reservations-list {
+  display: grid;
+  gap: 18px;
+}
+
+.reservation-card {
+  display: grid;
+  grid-template-columns: 155px 1fr;
+  overflow: hidden;
+  background: #191516;
+  border: 1px solid #382b2e;
+  border-radius: 8px;
+  animation: reservation-in 0.25s ease;
+}
+
+.reservation-poster {
+  display: grid;
+  place-items: center;
+  min-height: 250px;
+  overflow: hidden;
+  background: #261c1e;
+  color: #d5a1aa;
+  font:
+    24px Impact,
+    Arial,
+    sans-serif;
+}
+
+.reservation-poster img {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  object-fit: cover;
+}
+
+.reservation-content {
+  padding: 20px 23px;
+}
+
+.reservation-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #382b2e;
+}
+
+.reservation-top h2 {
+  margin: 0 0 6px;
+  font:
+    25px Impact,
+    Arial,
+    sans-serif;
+}
+
+.reservation-reference {
+  margin: 0;
+  color: #a99da0;
+  font-size: 12px;
+}
+
+.reservation-status {
+  padding: 6px 10px;
+  border: 1px solid #426c4c;
+  border-radius: 4px;
+  background: #17271b;
+  color: #a9e0b1;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.reservation-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 8px 0 13px;
+}
+
+.reservation-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid #302729;
+  font-size: 13px;
+}
+
+.reservation-detail span {
+  color: #a99da0;
+}
+
+.reservation-detail strong {
+  color: #f3e9ea;
+  text-align: right;
+}
+
+.reservation-bottom {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px 20px;
+  padding-top: 14px;
+}
+
+.reservation-seat-note {
+  grid-column: 1 / 3;
+  margin: 0;
+  padding: 11px 13px;
+  border-left: 3px solid #c08a4e;
+  background: #28201b;
+  color: #d8c8b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.reservation-total {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #c9bfc1;
+  font-size: 13px;
+}
+
+.reservation-total strong {
+  color: white;
+  font-size: 22px;
+}
+
+.reservation-actions {
+  justify-self: end;
+}
+
+.delete-reservation {
+  padding: 9px 13px;
+  border: 1px solid #75404a;
+  border-radius: 4px;
+  background: transparent;
+  color: #e7b8c0;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.delete-reservation:hover {
+  background: #6d2635;
+  color: white;
+}
+
+.empty-reservations {
+  max-width: 540px;
+  margin: 45px auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: #191516;
+  border: 1px solid #382b2e;
+  border-radius: 8px;
+}
+
+.empty-reservations[hidden] {
+  display: none;
+}
+
+.empty-icon {
+  margin-bottom: 12px;
+  color: #c8102e;
+  font-size: 36px;
+}
+
+.empty-reservations h2 {
+  margin-bottom: 9px;
+  font:
+    25px Impact,
+    Arial,
+    sans-serif;
+}
+
+.empty-reservations p {
+  margin-bottom: 22px;
+  color: #a99da0;
+}
+
+.reservations-button {
+  display: inline-block;
+  padding: 11px 20px;
+  border-radius: 5px;
+  background: #a83b4d;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.reservations-button:hover {
+  background: #c8102e;
+}
+
+.booking-list-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.confirm-secondary {
+  margin-top: 9px;
+  background: #302326;
+  border: 1px solid #68404a;
+}
