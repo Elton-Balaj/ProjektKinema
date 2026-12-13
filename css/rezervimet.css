@@ -220,14 +220,14 @@ body.reservations-page {
   display: inline-block;
   padding: 11px 20px;
   border-radius: 5px;
-  background: #a83b4d;
+  background: #c8102e;
   color: white;
   text-decoration: none;
   font-weight: bold;
 }
 
 .reservations-button:hover {
-  background: #c8102e;
+  background: #920b21;
 }
 
 .booking-list-link {
