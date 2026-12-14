@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rezervimi i biletave | KinoMax</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/rezervimi.css" />
+  </head>
+  <body class="booking-page">
+    <header class="koka">
+      <img
+        id="figura"
+        src="Logo/kino-logo-png_seeklogo-444169-removebg-preview.png"
+        alt="Logo"
+        width="90"
+      />
+
+      <a class="logo" href="index.html">Kino<span>Max</span></a>
+
+      <nav class="navbar">
+        <ul id="listaNav">
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="filmat.html">Filmat</a></li>
+          <li><a href="rezervimet.html">Rezervimet</a></li>
+          <li><a href="rrethnesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="regjistrohu.html">Regjistrohu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="booking-main">
+      <div class="booking-heading">
+        <a class="back-link" href="filmat.html">← Kthehu te filmat</a>
+        <p class="booking-eyebrow">KINOMAX · REZERVIM ONLINE</p>
+        <h1>Rezervo biletat</h1>
+        <p class="booking-subtitle">
+          Zgjidh shfaqjen dhe numrin e biletave për filmin tënd.
+        </p>
+      </div>
+
+      <div id="missingMovie" class="booking-alert" hidden>
+        Nuk është zgjedhur asnjë film. Kthehu te lista e filmave dhe kliko
+        “Rezervo”.
+      </div>
+
+      <section class="booking-movie" aria-label="Informacionet e filmit">
+        <div id="bookingPoster" class="booking-poster">
+          <span>KinoMax</span>
+        </div>
+        <div class="booking-movie-info">
+          <span class="booking-label">FILMI I ZGJEDHUR</span>
+          <h2 id="bookingTitle">Filmi</h2>
+          <p id="bookingDescription" class="booking-description"></p>
+          <div class="movie-tags">
+            <span>★ <b id="bookingRating">—</b></span>
+            <span>◷ <b id="bookingDuration">—</b></span>
+            <span>● <b id="bookingGenre">—</b></span>
+          </div>
+        </div>
+      </section>
+
+      <div class="booking-layout">
+        <section class="booking-card">
+          <div class="section-title">
+            <span>01</span>
+            <div>
+              <h2>Zgjidh shfaqjen</h2>
+              <p>Data, orari dhe salla</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <label class="field"
+              >Data e shfaqjes
+              <input id="showDate" type="date" required />
+            </label>
+            <label class="field"
+              >Orari
+              <select id="showTime" required>
+                <option value="14:00">14:00</option>
+                <option value="16:00">16:00</option>
+                <option value="18:00">18:00</option>
+                <option value="20:00">20:00</option>
+                <option value="22:00">22:00</option>
+              </select>
+            </label>
+            <label class="field field-full"
+              >Salla
+              <select id="showRoom" required>
+                <option value="Salla 1">Salla 1</option>
+                <option value="Salla 2">Salla 2</option>
+                <option value="Salla VIP">Salla VIP</option>
+              </select>
+            </label>
+          </div>
+          <div class="seat-policy">
+            <span class="policy-icon">i</span>
+            <p>
+              <strong>Ulëset nuk përzgjidhen online.</strong> Ulësen tuaj mund
+              ta zgjidhni fizikisht në kinema, pas paraqitjes së biletës.
+            </p>
+          </div>
+
+          <div class="section-title ticket-title">
+            <span>02</span>
+            <div>
+              <h2>Numri i biletave</h2>
+              <p>Zgjidh sa bileta dëshiron të rezervosh</p>
+            </div>
+          </div>
+          <div class="ticket-control">
+            <div>
+              <strong>Bileta</strong
+              ><small id="ticketPriceLabel">4,00 € për person</small>
+            </div>
+            <div class="quantity-control">
+              <button
+                type="button"
+                id="decreaseTickets"
+                aria-label="Zvogëlo numrin e biletave"
+              >
+                −
+              </button>
+              <output id="ticketCount" aria-live="polite">1</output>
+              <button
+                type="button"
+                id="increaseTickets"
+                aria-label="Rrit numrin e biletave"
+              >
+                +
+              </button>
+            </div>
+          </div>
+          <p class="ticket-limit">Mund të rezervosh nga 1 deri në 8 bileta.</p>
+        </section>
+
+        <aside class="booking-card booking-summary">
+          <div class="section-title">
+            <span>03</span>
+            <div>
+              <h2>Përmbledhja</h2>
+              <p>Kontrollo detajet para konfirmimit</p>
+            </div>
+          </div>
+          <dl class="summary-list">
+            <div>
+              <dt>Filmi</dt>
+              <dd id="summaryMovie">—</dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd id="summaryDate">—</dd>
+            </div>
+            <div>
+              <dt>Orari</dt>
+              <dd id="summaryTime">14:00</dd>
+            </div>
+            <div>
+              <dt>Salla</dt>
+              <dd id="summaryRoom">Salla 1</dd>
+            </div>
+            <div>
+              <dt>Numri i biletave</dt>
+              <dd id="summaryTickets">1</dd>
+            </div>
+            <div>
+              <dt>Çmimi për biletë</dt>
+              <dd id="summaryUnitPrice">4,00 €</dd>
+            </div>
+          </dl>
+          <div class="summary-total">
+            <span>Totali</span><strong id="summaryTotal">3,00 €</strong>
+          </div>
+          <button
+            type="button"
+            id="confirmBooking"
+            class="confirm-button"
+            disabled
+          >
+            Konfirmo rezervimin
+          </button>
+          <p class="secure-note">
+            Rezervimi konfirmohet pasi të kontrollosh të dhënat.
+          </p>
+        </aside>
+      </div>
+    </main>
+
+    <section
+      id="confirmationModal"
+      class="confirmation-modal"
+      hidden
+      aria-modal="true"
+      role="dialog"
+      aria-labelledby="confirmationTitle"
+    >
+      <div class="confirmation-card">
+        <div class="success-mark">✓</div>
+        <p class="booking-eyebrow">KINOMAX · REZERVIMI U KRYE</p>
+        <h2 id="confirmationTitle">Rezervimi u konfirmua!</h2>
+        <p class="confirmation-intro">
+          Ruaje numrin e rezervimit dhe paraqite në kinema.
+        </p>
+        <div class="booking-reference">
+          <span>Numri i rezervimit</span
+          ><strong id="bookingReference">—</strong>
+        </div>
+        <dl id="confirmedDetails" class="confirmed-details"></dl>
+        <p class="confirmation-seat-note">
+          Ulëset nuk janë caktuar online. Zgjedhja e ulëses bëhet fizikisht në
+          kinema pas paraqitjes së biletës.
+        </p>
+        <a href="rezervimet.html" class="confirm-button booking-list-link"
+          >Shiko rezervimet</a
+        >
+        <button
+          type="button"
+          id="closeConfirmation"
+          class="confirm-button confirm-secondary"
+        >
+          Mbyll
+        </button>
+      </div>
+    </section>
+
+    <script src="javascript/rezervimi.js"></script>
+  </body>
+</html>
